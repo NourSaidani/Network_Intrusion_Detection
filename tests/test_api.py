@@ -1,6 +1,6 @@
 import unittest
 
-from api import app
+from src.api import app
 
 
 class NetworkAPIValidationTests(unittest.TestCase):
