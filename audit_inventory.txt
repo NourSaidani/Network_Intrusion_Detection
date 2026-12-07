@@ -1,0 +1,59 @@
+PROJECT: C:\Users\saida\Documents\Network_Intrusion_Detection
+
+GIT:
+Git folder exists: False
+
+ROOT FILES:
+api-error.log
+api.log
+api_server.log
+api_server_error.log
+client_test.log
+final_audit.py
+final_https.log
+final_https_error.log
+generate_certificate.py
+https-console-error.log
+https-console.log
+https-error.log
+https.log
+https_debug.log
+https_server.log
+https_stderr.log
+https_stdout.log
+process_test.py
+process_test_err.log
+process_test_out.log
+requirements.txt
+run_https.py
+run_waitress.py
+server.crt
+server.key
+waitress-error.log
+waitress.log
+waitress_err.log
+waitress_out.log
+
+data : 1 files
+C:\Users\saida\Documents\Network_Intrusion_Detection\data\network_traffic.csv
+
+models : 1 files
+C:\Users\saida\Documents\Network_Intrusion_Detection\models\random_forest_model.joblib
+
+reports : 0 files
+
+results : 5 files
+C:\Users\saida\Documents\Network_Intrusion_Detection\results\api-error.log
+C:\Users\saida\Documents\Network_Intrusion_Detection\results\api.log
+C:\Users\saida\Documents\Network_Intrusion_Detection\results\confusion_matrix.png
+C:\Users\saida\Documents\Network_Intrusion_Detection\results\final_audit.json
+C:\Users\saida\Documents\Network_Intrusion_Detection\results\metrics.json
+
+src : 4 files
+C:\Users\saida\Documents\Network_Intrusion_Detection\src\api.py
+C:\Users\saida\Documents\Network_Intrusion_Detection\src\client_test.py
+C:\Users\saida\Documents\Network_Intrusion_Detection\src\entrainer.py
+C:\Users\saida\Documents\Network_Intrusion_Detection\src\generer_flux.py
+
+TEST FILES:
+C:\Users\saida\Documents\Network_Intrusion_Detection\src\client_test.py

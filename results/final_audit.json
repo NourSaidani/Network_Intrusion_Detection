@@ -1,0 +1,120 @@
+{
+    "previously_verified": {
+        "health_endpoint": "PASS",
+        "normal_prediction": "PASS",
+        "intrusion_prediction": "PASS",
+        "invalid_protocol": "PASS",
+        "empty_json": "PASS",
+        "waitress_port_5000": "PASS"
+    },
+    "new_checks": {
+        "Client test file exists": {
+            "status": "PASS",
+            "detail": ""
+        },
+        "Client test file is non-empty": {
+            "status": "FAIL",
+            "detail": "0"
+        },
+        "Saved model loads": {
+            "status": "PASS",
+            "detail": "Pipeline"
+        },
+        "Evaluation metrics readable": {
+            "status": "PASS",
+            "detail": ""
+        },
+        "At least one CSV dataset exists": {
+            "status": "PASS",
+            "detail": "1"
+        },
+        "Syntax: api.py": {
+            "status": "PASS",
+            "detail": ""
+        },
+        "Syntax: client_test.py": {
+            "status": "PASS",
+            "detail": ""
+        },
+        "Syntax: entrainer.py": {
+            "status": "PASS",
+            "detail": ""
+        },
+        "Syntax: generer_flux.py": {
+            "status": "PASS",
+            "detail": ""
+        },
+        "HTTPS certificate files exist": {
+            "status": "FAIL",
+            "detail": "[]"
+        }
+    },
+    "files": {
+        "API": {
+            "exists": true,
+            "size_bytes": 2948
+        },
+        "Client test": {
+            "exists": true,
+            "size_bytes": 0
+        },
+        "Training script": {
+            "exists": true,
+            "size_bytes": 5115
+        },
+        "Traffic generator": {
+            "exists": true,
+            "size_bytes": 3695
+        },
+        "Random Forest model": {
+            "exists": true,
+            "size_bytes": 595938
+        },
+        "Metrics": {
+            "exists": true,
+            "size_bytes": 756
+        },
+        "Confusion matrix": {
+            "exists": true,
+            "size_bytes": 30883
+        },
+        "Requirements": {
+            "exists": true,
+            "size_bytes": 10
+        },
+        "CSV datasets": [
+            {
+                "file": "data\\network_traffic.csv",
+                "rows_including_header": 5001
+            }
+        ],
+        "HTTPS certificates": []
+    },
+    "api_edge_tests": {
+        "Negative numeric value": {
+            "status": "PASS",
+            "http_status": 400
+        },
+        "Non-numeric value": {
+            "status": "PASS",
+            "http_status": 400
+        },
+        "Boolean numeric value": {
+            "status": "PASS",
+            "http_status": 400
+        },
+        "Unexpected feature": {
+            "status": "PASS",
+            "http_status": 400
+        },
+        "Missing feature": {
+            "status": "PASS",
+            "http_status": 400
+        }
+    },
+    "summary": {
+        "passed": 13,
+        "failed": 2,
+        "not_run": 0
+    }
+}
