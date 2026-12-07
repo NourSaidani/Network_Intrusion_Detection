@@ -1,36 +1,28 @@
+# Python environments and caches
 .venv/
+venv/
+env/
 __pycache__/
+*.py[cod]
 .pytest_cache/
-*.py[cod]
-*.log
-server.key
-.env
-.env.*
-!.env.example
+.mypy_cache/
+.ruff_cache/
 
-# Local environment and secrets
-.venv/
-venv/
-__pycache__/
-*.py[cod]
+# Logs and local runtime files
 *.log
-server.key
-*.pfx
-*.p12
+*.pid
+.DS_Store
+Thumbs.db
+
+# Secrets and local TLS material
 .env
 .env.*
 !.env.example
-.venv/
-venv/
-__pycache__/
-*.py[cod]
-*.log
 *.key
 *.pem
 *.pfx
 *.p12
-.env
-.env.*
-!.env.example
 server.crt
+
+# Git internals
 .git/
