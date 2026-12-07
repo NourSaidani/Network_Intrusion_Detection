@@ -52,7 +52,7 @@ def predict():
             "unexpected": extra
         }), 400
 
-    if data["protocol"] not in PROTOCOLS:
+    if not isinstance(data["protocol"], str) or data["protocol"] not in PROTOCOLS:
         return jsonify({
             "error": "Protocol must be TCP, UDP or ICMP"
         }), 400
